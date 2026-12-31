@@ -1,0 +1,102 @@
+/* css/settings.css : شاشة الإعدادات */
+
+.settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  padding: 8px 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 14px;
+}
+
+.setting-link {
+  width: 100%;
+  border: 0;
+  text-align: right;
+  color: inherit;
+}
+
+.setting-link svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.setting-link.danger span {
+  color: #ff8aa0;
+}
+
+/* زر التشغيل والإيقاف */
+.switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 44px;
+  height: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--white);
+  transition: transform 0.2s ease;
+}
+
+.switch.on {
+  border-color: var(--pink);
+  background: var(--pink);
+}
+
+.switch.on::after {
+  background: #1a0612;
+  transform: translateX(-18px);
+}
+
+/* أزرار الاختيار (كامل / خفيف ...) */
+.seg {
+  display: flex;
+  gap: 4px;
+}
+
+.seg-btn {
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  background: none;
+  font-size: 12px;
+}
+
+.seg-btn.active {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: #1a0612;
+  font-weight: 700;
+}
+
+/* وضع الأنيميشن الخفيف: بنوقف الحركات الثقيلة في CSS */
+body.light-anim .glow,
+body.light-anim .splash-name,
+body.light-anim .splash-hint {
+  animation: none;
+}

@@ -1,0 +1,104 @@
+/* css/sheet.css : النافذة اللي بتطلع من تحت (اختيار الخط) */
+
+.sheet-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 45;
+  display: none;
+  align-items: flex-end;
+  background: rgba(5, 2, 6, 0.55);
+}
+
+.sheet-overlay.show {
+  display: flex;
+}
+
+.sheet {
+  width: 100%;
+  max-height: 85%;
+  overflow-y: auto;
+  padding: 18px 20px calc(24px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid rgba(255, 122, 184, 0.45);
+  border-radius: 28px 28px 0 0;
+  background: rgba(24, 8, 18, 0.97);
+}
+
+.sheet-handle {
+  width: 40px;
+  height: 4px;
+  margin: 0 auto 14px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.sheet-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.sheet-sub {
+  margin-bottom: 12px;
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+.font-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.font-option {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  text-align: right;
+}
+
+.font-option.selected {
+  border-color: var(--gold);
+  background: rgba(242, 210, 122, 0.1);
+}
+
+.font-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--pink-soft);
+}
+
+.font-head svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.font-sample {
+  margin-top: 2px;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.sheet-done {
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* القيمة الحالية جنب السهم في صف الإعدادات */
+.setting-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--pink-soft);
+}
