@@ -2,7 +2,7 @@
 
 // غيّر الرقم ده (v1 ثم v2 ثم v3...) كل ما ترفع نسخة جديدة من التطبيق على GitHub،
 // عشان الموبايلات تعرف إن فيه تحديث
-const CACHE_VERSION = 'v2';
+const CACHE_VERSION = 'v3';
 
 const SHELL_CACHE = 'aldelr-shell-' + CACHE_VERSION;
 const RUNTIME_CACHE = 'aldelr-runtime';
